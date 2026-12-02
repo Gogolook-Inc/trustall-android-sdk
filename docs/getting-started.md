@@ -235,7 +235,7 @@ Rules common to every provider:
 
 | Property | Module | Description |
 |----------|--------|-------------|
-| `Trustall.auth` | trustall-core | Device and member registration |
+| `Trustall.auth` | trustall-core | Device registration |
 | `Trustall.callerId` | trustall-callerid | Caller ID and call events |
 | `Trustall.callLog` | trustall-calllog | Call log retrieval and upload |
 | `Trustall.contact` | trustall-contact | Contact lookup |

@@ -31,7 +31,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
-import java.util.UUID
 
 class DemoApplication : Application() {
 
@@ -59,7 +58,7 @@ class DemoApplication : Application() {
             SdkBootstrap.initialize(this@DemoApplication)
             Log.d("DemoApplication", "deviceId in use: ${Trustall.deviceId}")
             if (Trustall.auth.getUserId().isEmpty()) {
-                when (val result = Trustall.auth.register(memberId = UUID.randomUUID().toString())) {
+                when (val result = Trustall.auth.register(memberId = "")) {
                     is AuthResult.Success -> {
                         Log.d("DemoApplication", "Registered successfully")
                     }
